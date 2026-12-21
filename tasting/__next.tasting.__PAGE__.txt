@@ -1,0 +1,40 @@
+2:"$Sreact.fragment"
+3:"/hearth-restaurant-demo/_next/static/chunks/14t6jq330z2_4.js"
+4:"/hearth-restaurant-demo/_next/static/chunks/19nyglitfzyur.js"
+5:"/hearth-restaurant-demo/_next/static/chunks/146j1i8pp97i-.js"
+6:"/hearth-restaurant-demo/_next/static/chunks/18q2x0f51ee5t.js"
+7:"/hearth-restaurant-demo/_next/static/chunks/3bk-u2vowr2vw.js"
+8:"/hearth-restaurant-demo/_next/static/chunks/3yo5pl6-be87k.js"
+9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
+f:"/hearth-restaurant-demo/_next/static/chunks/2w4h21afd1ow3.js"
+10:I[29376,["$3","$4","$5","$6","$7","$8","$f"],"TastingMenu"]
+11:I[96439,["$3","$4","$5","$6","$7","$8","$f"],"Faq"]
+12:I[16169,["$3","$4","$5","$6","$7","$8","$f"],"Reveal"]
+13:I[90042,["$3","$4","$5","$6","$7","$8","$f"],"EmberField"]
+14:I[14660,["$3","$4","$5","$6","$7","$8","$f"],"Magnetic"]
+15:I[22016,["$3","$4","$5","$6","$7","$8","$f"],""]
+1a:"ViewportBoundary"
+1b:I[97367,["$3","$4","$5","$6","$7","$8"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$3","$4","$5","$6","$7","$8"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+c:X
+c:C
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"relative overflow-hidden pt-16 pb-14 sm:pt-24 sm:pb-20","children":[["$","div",null,{"aria-hidden":true,"className":"bg-grain absolute inset-0 -z-10 opacity-[0.07] mix-blend-multiply dark:mix-blend-screen"}],["$","div",null,{"aria-hidden":true,"className":"absolute -top-40 right-[-10%] -z-10 h-[460px] w-[460px] rounded-full bg-brand-400/20 blur-[120px]"}],["$","div",null,{"aria-hidden":true,"className":"absolute top-20 left-[-15%] -z-10 h-[320px] w-[320px] rounded-full bg-accent-400/15 blur-[110px]"}],["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8","children":[["$","p",null,{"className":"inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.22em] text-hi uppercase","children":[["$","span",null,{"aria-hidden":true,"className":"h-1.5 w-1.5 animate-flicker rounded-full bg-brand-500 shadow-[0_0_10px_2px_var(--color-brand-400)]"}],"Chef’s tasting menu"]}],["$","h1",null,{"className":"mt-5 max-w-5xl text-6xl leading-[0.98] text-balance sm:text-8xl","children":["From first light ",["$","em",null,{"children":"to last embers"}]]}],["$","p",null,{"className":"mt-6 max-w-2xl text-lg text-pretty sm:text-xl","children":"Seven courses that follow the fire from first light to last embers. Served to the whole table, Tuesday to Saturday from 17:30. A vegetarian version is always available."}],"$undefined"]}]]}],["$","$L10",null,{}],["$","section",null,{"className":"border-t border-line py-24","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 grid gap-12 lg:grid-cols-[1fr_1.4fr]","children":[["$","div",null,{"className":"max-w-3xl","children":[["$","p",null,{"className":"inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.22em] text-hi uppercase","children":[["$","span",null,{"aria-hidden":true,"className":"h-1.5 w-1.5 animate-flicker rounded-full bg-brand-500 shadow-[0_0_10px_2px_var(--color-brand-400)]"}],"Good to know"]}],["$","h2",null,{"className":"mt-4 text-5xl leading-[1.02] text-balance sm:text-6xl","children":"Before you book"}],"$undefined"]}],["$","$L11",null,{"items":[{"q":"Does the whole table need to order it?","a":"Yes. The courses are timed for the table, so everyone eats together. Vegetarians and other diets can have their own version."},{"q":"How long does it take?","a":"About two and a half hours. We keep your table for three, so there is no rush."},{"q":"Can you work around allergies?","a":"Almost always. Let us know when you book and the kitchen will adapt each course."},{"q":"Can we sit at the chef’s counter?","a":"The counter seats eight and serves the tasting menu only. Choose “Counter” when you book."}]}]]}]}],["$","section",null,{"className":"py-24 sm:py-32","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8","children":["$","$L12",null,{"children":["$","div",null,{"className":"relative isolate overflow-hidden rounded-[2.5rem] bg-[#1a100b] px-6 py-24 text-center sm:px-16","children":[["$","div",null,{"aria-hidden":true,"className":"absolute inset-x-0 -bottom-40 -z-10 mx-auto h-80 w-[80%] rounded-full bg-brand-500/45 blur-[100px]"}],["$","$L13",null,{"className":"absolute inset-0 -z-10","density":0.8}],["$","h2",null,{"className":"mx-auto max-w-3xl text-6xl leading-[1] text-[#f6ede2] sm:text-8xl","children":"Seven courses, one fire"}],["$","p",null,{"className":"mx-auto mt-6 max-w-xl text-lg text-[#d9c9b8]","children":"Tuesday to Saturday from 17:30. Book up to 30 days ahead."}],["$","$L14",null,{"className":"mt-10 inline-block","children":["$","$L15",null,{"className":"inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-40 shadow-[0_12px_40px_-14px_var(--color-brand-500)] h-14 bg-[#f6ede2] px-9 text-base text-[#1a100b] hover:bg-white dark:bg-[#f6ede2] dark:hover:bg-white","href":"/reservations?tasting=1","children":["Book the tasting menu"," ","$L16"]}]}]]}]}]}]}]],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$d"}}]]
+1:[["children",{"s":"tasting","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tasting menu · Hearth"}],["$","meta","1",{"name":"description","content":"Seven courses that follow the fire, $95 per person, with a wine or zero-proof pairing."}],["$","link","2",{"rel":"icon","href":"/hearth-restaurant-demo/icon.svg?icon.1nbfarid94uxb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1f","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$d"}},"u":"$@21","b":"AWFjAxJ2zjphEYVQ_R6Kp"}
+22:I[5014,["$3","$4","$5","$6","$7","$8","$f"],"default"]
+23:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+16:["$","$L22",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"size":18}]
+17:["$","script","script-0",{"src":"/hearth-restaurant-demo/_next/static/chunks/2w4h21afd1ow3.js","async":true}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+21:true
+d:300
+24:null
+d:C
+b:"$undefined"
+20:"$undefined"
+19:"$undefined"

@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/hearth-restaurant-demo/_next/static/chunks/14t6jq330z2_4.js"
+4:"/hearth-restaurant-demo/_next/static/chunks/19nyglitfzyur.js"
+5:"/hearth-restaurant-demo/_next/static/chunks/146j1i8pp97i-.js"
+6:"/hearth-restaurant-demo/_next/static/chunks/18q2x0f51ee5t.js"
+7:"/hearth-restaurant-demo/_next/static/chunks/3bk-u2vowr2vw.js"
+8:"/hearth-restaurant-demo/_next/static/chunks/3yo5pl6-be87k.js"
+9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
+f:I[5014,["$3","$4","$5","$6","$7","$8"],"default"]
+10:I[22016,["$3","$4","$5","$6","$7","$8"],""]
+11:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6","$7","$8"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6","$7","$8"],"$17"]
+19:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+c:X
+c:C
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"relative flex min-h-[72vh] items-center overflow-hidden py-24","children":["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 text-center","children":[["$","div",null,{"className":"relative mx-auto grid h-56 w-56 place-items-center rounded-full border-[10px] border-[var(--plate-rim)] bg-[var(--plate)] shadow-2xl","children":[["$","div",null,{"className":"absolute inset-6 rounded-full border-4 border-[var(--plate-rim)] opacity-50"}],["$","$Lf",null,{"icon":{"name":"utensils-crossed","size":24,"node":[["path",{"d":"m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8","key":"n7qcjb"}],["path",{"d":"M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7","key":"1p8or6"}],["path",{"d":"m2.1 21.8 6.4-6.3","key":"yn04lh"}],["path",{"d":"m19 5-7 7","key":"194lzd"}]],"aliases":["fork-knife-crossed"]},"className":"text-muted/60","size":56,"aria-hidden":true}]]}],["$","p",null,{"className":"mt-10 font-serif text-2xl text-hi italic","children":"404"}],["$","h1",null,{"className":"mt-2 text-5xl sm:text-7xl","children":"This plate is empty"}],["$","p",null,{"className":"mx-auto mt-4 max-w-md","children":"The page you wanted isn’t on the menu any more, or never was. Let’s get you back to the good stuff."}],["$","$L10",null,{"className":"inline-flex h-12 items-center justify-center gap-2 rounded-full px-7 text-sm font-semibold transition-all duration-300 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-40 bg-brand-600 text-white shadow-[0_12px_40px_-14px_var(--color-brand-500)] hover:bg-brand-500 dark:bg-brand-500 dark:hover:bg-brand-400 mt-10","href":"/","children":[["$","$Lf",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":18}]," Back home"]}]]}]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$d"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hearth: Wood-fired kitchen & wine bar"}],["$","meta","1",{"name":"description","content":"Hearth is a neighbourhood restaurant cooking seasonal food over a wood fire, with a long list of natural wine and a table waiting for you."}],["$","link","2",{"rel":"icon","href":"/hearth-restaurant-demo/icon.svg?icon.1nbfarid94uxb.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$d"}},"u":"$@1b","b":"AWFjAxJ2zjphEYVQ_R6Kp"}
+13:null
+1b:true
+d:300
+d:C
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"
